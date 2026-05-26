@@ -1,0 +1,40 @@
+2026-05-26T10:34:18.206+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] c.example.bai2_ss10.Bai2Ss10Application  : Starting Bai2Ss10Application using Java 17.0.12 with PID 9164 (D:\BaiTapBenRIKKEIEDU\web sevice\session10\Bai2_ss10\build\classes\java\main started by Loc Nguyen in D:\BaiTapBenRIKKEIEDU\web sevice\session10\Bai2_ss10)
+2026-05-26T10:34:18.210+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] c.example.bai2_ss10.Bai2Ss10Application  : No active profile set, falling back to 1 default profile: "default"
+2026-05-26T10:34:18.264+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-26T10:34:18.264+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-26T10:34:18.969+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-26T10:34:19.033+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 3 JPA repository interfaces.
+2026-05-26T10:34:19.535+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-26T10:34:19.549+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-26T10:34:19.549+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-26T10:34:19.598+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1333 ms
+2026-05-26T10:34:19.791+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-26T10:34:19.873+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-26T10:34:20.426+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-26T10:34:20.469+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-26T10:34:20.881+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@38ccf1f3
+2026-05-26T10:34:20.884+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-26T10:34:20.947+07:00  WARN 9164 --- [Bai2_ss10] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-26T10:34:20.970+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bai2_ss10?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: bai2_ss10/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-26T10:34:22.038+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-26T10:34:22.307+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T10:34:22.403+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-26T10:34:22.733+07:00  WARN 9164 --- [Bai2_ss10] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26T10:34:23.123+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-26T10:34:23.128+07:00  INFO 9164 --- [Bai2_ss10] [restartedMain] c.example.bai2_ss10.Bai2Ss10Application  : Started Bai2Ss10Application in 5.441 seconds (process running for 6.711)
+2026-05-26T10:34:27.892+07:00  INFO 9164 --- [Bai2_ss10] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-26T10:34:27.953+07:00  INFO 9164 --- [Bai2_ss10] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-26T10:34:27.959+07:00  INFO 9164 --- [Bai2_ss10] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26T10:34:27.963+07:00  INFO 9164 --- [Bai2_ss10] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-26T10:34:27.970+07:00  INFO 9164 --- [Bai2_ss10] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
